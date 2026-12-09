@@ -1,0 +1,17 @@
+{
+  "name": "손가락 배구",
+  "short_name": "손가락 배구",
+  "description": "탭 리시브, 탭 토스, 꾹 눌렀다 떼는 스파이크로 하는 폰 배구 게임",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f2f66",
+  "theme_color": "#0f2f66",
+  "lang": "ko",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
